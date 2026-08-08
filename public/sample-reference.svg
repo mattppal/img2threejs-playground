@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8e6e1"/>
+      <stop offset="100%" stop-color="#cfcbc4"/>
+    </linearGradient>
+    <linearGradient id="case" x1="30%" y1="0%" x2="70%" y2="100%">
+      <stop offset="0%" stop-color="#faf8f5"/>
+      <stop offset="100%" stop-color="#d8d4cc"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="8"/>
+      <feOffset dx="0" dy="12" result="offsetblur"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.25"/>
+      </feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <ellipse cx="320" cy="520" rx="200" ry="28" fill="#000" opacity="0.12"/>
+  <g filter="url(#soft)" transform="translate(320 340) rotate(-8)">
+    <rect x="-170" y="-40" width="340" height="120" rx="36" fill="url(#case)" stroke="#b8b4ac" stroke-width="3"/>
+    <rect x="-165" y="-95" width="330" height="58" rx="28" fill="#f5f3ef" stroke="#b0aca4" stroke-width="2"/>
+    <rect x="-150" y="-88" width="300" height="4" fill="#3a3a3a" opacity="0.35"/>
+    <ellipse cx="120" cy="15" rx="10" ry="10" fill="#5eead4"/>
+    <ellipse cx="-70" cy="5" rx="42" ry="22" fill="#2a2a2a" opacity="0.85"/>
+    <ellipse cx="70" cy="5" rx="42" ry="22" fill="#2a2a2a" opacity="0.85"/>
+    <rect x="-88" y="18" width="18" height="36" rx="8" fill="#222"/>
+    <rect x="70" y="18" width="18" height="36" rx="8" fill="#222"/>
+  </g>
+  <text x="32" y="48" font-family="system-ui,sans-serif" font-size="14" fill="#6b7280">Reference  earbuds charging case (3/4)</text>
+</svg>
