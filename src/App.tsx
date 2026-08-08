@@ -1,10 +1,10 @@
 import { useState } from 'react'
-import factorySource from './models/createEarbudsCaseModel.ts?raw'
+import factorySource from './models/createInstantCameraModel.ts?raw'
 import { ReferencePanel, SourcePanel } from './components/PlaygroundPanels'
 import { SceneViewport } from './components/SceneViewport'
 
-const DEFAULT_REFERENCE = '/sample-reference.svg'
-const FACTORY_FILENAME = 'createEarbudsCaseModel.ts'
+const DEFAULT_REFERENCE = '/instant-camera-reference.webp'
+const FACTORY_FILENAME = 'createInstantCameraModel.ts'
 
 /** Shared panel height below header on large screens */
 const PANEL_HEIGHT =

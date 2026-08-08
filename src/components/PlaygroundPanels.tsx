@@ -46,11 +46,11 @@ export function ReferencePanel({
           onChange={(e) => handleFile(e.target.files?.[0])}
         />
       </div>
-      <div className="flex min-h-0 flex-1 items-center justify-center overflow-hidden rounded-lg border border-neutral-200 bg-neutral-100 p-2">
+      <div className="flex min-h-[220px] flex-1 items-center justify-center overflow-hidden rounded-lg border border-neutral-200 bg-neutral-200 p-2">
         <img
           src={referenceUrl}
           alt="Reference used for the procedural reconstruction"
-          className="max-h-full max-w-full object-contain"
+          className="max-h-full max-w-full rounded object-contain"
         />
       </div>
       {uploadHint ? (

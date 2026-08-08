@@ -6,23 +6,23 @@ import {
   PerspectiveCamera,
 } from '@react-three/drei'
 import { useMemo } from 'react'
-import { createEarbudsCaseModel } from '../models/createEarbudsCaseModel'
+import { createInstantCameraModel } from '../models/createInstantCameraModel'
 
 function ProceduralSample() {
-  const model = useMemo(() => createEarbudsCaseModel({ scale: 1.2 }), [])
+  const model = useMemo(() => createInstantCameraModel({ scale: 1 }), [])
 
   return (
     <>
-      <PerspectiveCamera makeDefault position={[2.2, 1.4, 2.6]} fov={42} />
-      <ambientLight intensity={0.45} />
+      <PerspectiveCamera makeDefault position={[1.7, 1.1, 2.3]} fov={42} />
+      <ambientLight intensity={0.4} />
       <directionalLight position={[4, 6, 3]} intensity={1.1} castShadow />
       <directionalLight position={[-3, 2, -2]} intensity={0.35} />
       <Environment preset="city" />
-      <group position={[0, -0.05, 0]}>
+      <group position={[0, 0.15, 0]}>
         <primitive object={model} />
       </group>
       <ContactShadows
-        position={[0, -0.22, 0]}
+        position={[0, -0.62, 0]}
         opacity={0.45}
         scale={8}
         blur={2.5}
@@ -31,9 +31,9 @@ function ProceduralSample() {
       <OrbitControls
         makeDefault
         enablePan={false}
-        minDistance={1.8}
-        maxDistance={5}
-        target={[0, 0.05, 0]}
+        minDistance={1.6}
+        maxDistance={6}
+        target={[0, 0.1, 0]}
       />
     </>
   )
